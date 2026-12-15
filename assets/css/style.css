@@ -315,3 +315,12 @@ html:has(.lightbox[open]){overflow:hidden}
 .coach-placeholder img{width:min(38%,141px);height:auto;aspect-ratio:auto}
 .coach-placeholder span{font:800 12px DM;text-transform:uppercase;letter-spacing:.14em;padding:0 18px}
 @media(max-width:700px){.coach-placeholder{aspect-ratio:1.6}}
+
+footer.wrap{height:auto;min-height:var(--head);padding-block:20px;gap:12px 20px;flex-wrap:wrap}
+.site-credit{color:#ccc}
+.site-credit a{font-weight:750;color:var(--orange);white-space:nowrap;text-underline-offset:4px}
+.site-credit a:is(:hover,:focus-visible){color:white;text-decoration:underline;text-decoration-color:var(--orange)}
+@media(max-width:800px){
+  footer.wrap{justify-content:center;text-align:center;font-size:13px}
+  footer.wrap .site-credit{order:1;flex-basis:100%}
+}
