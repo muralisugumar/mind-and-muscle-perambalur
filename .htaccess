@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+index\.html[?\s] [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^(?:sitemap_index|page-sitemap|post-sitemap)\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^our-services/?$ /programs.html [R=301,L]
+RewriteRule ^gym-in-perambalur-about-us(?:/index\.html|/)?$ /about.html [R=301,L]
+RewriteRule ^gym-services-in-perambalur(?:/index\.html|/)?$ /programs.html [R=301,L]
+RewriteRule ^personal-training(?:/index\.html|/)?$ /personal-training.html [R=301,L]
+RewriteRule ^blog(?:/index\.html|/)?$ /blog.html [R=301,L]
+RewriteRule ^contact-us(?:/index\.html|/)?$ /contact.html [R=301,L]
+RewriteRule ^best-fitness-workouts-for-busy-indian-professionals(?:/index\.html|/)?$ /workouts-for-busy-professionals.html [R=301,L]
+</IfModule>
