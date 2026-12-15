@@ -324,7 +324,11 @@ footer.wrap{height:auto;min-height:var(--head);padding-block:20px;gap:12px 20px;
   footer.wrap{font-size:clamp(11px,3vw,13px);gap:4px;white-space:nowrap;flex-wrap:nowrap;padding-block:9px}
   footer .footer-full{display:none}
   footer .site-credit{font-size:inherit}
-  .to-top{display:grid;place-items:center;width:44px;height:44px;flex:none;margin-right:-8px}
-  .to-top .arrow{box-sizing:content-box;width:15px;height:15px;padding:5px;border:1px solid #666;border-radius:50%}
-  .to-top:is(:active,:focus-visible){color:var(--orange)}
+}
+.to-top{display:grid;place-items:center;width:44px;height:44px;flex:none;margin-right:-8px}
+.to-top .arrow{box-sizing:content-box;width:15px;height:15px;padding:5px;border:1px solid #666;border-radius:50%;transition:color .2s,border-color .2s}
+.to-top:is(:hover,:active,:focus-visible) .arrow{color:var(--orange);border-color:currentColor}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes footer-rise{0%,60%,100%{transform:translateY(0)}74%{transform:translateY(-3px)}87%{transform:translateY(0)}}
+  .to-top:not(:hover,:focus-visible,:active) .arrow path{animation:footer-rise 2.8s ease-in-out infinite}
 }
